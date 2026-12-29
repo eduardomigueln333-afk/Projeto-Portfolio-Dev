@@ -1,0 +1,58 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --text-color-red: #E3646E;
+    --text-color-purple: #BB72E9;
+    --text-color-blue: #3996DB;
+    --text-color-green: #82BC4F;
+    --text-color-yellow: #EABD5F;
+
+    --base-color-gray-100: #E2E4E9;
+    --base-color-gray-200: #C0C4CE;
+    --base-color-gray-300: #878EA1;
+    --base-color-gray-400: #292C34;
+    --base-color-gray-500: #16181D;
+    --base-color-gray-600: #0D0E11;
+
+    --font-famlily-asap: 'Asap', sans-serif; 
+    --title-lg: 700 56px/120% var(--font-famlily-asap);
+    --title-md: 700 24px/120% var(--font-famlily-asap);
+    --title-sm: 700 16px/120% var(--font-famlily-asap);
+
+    --font-family-inconsolata: 'Inconsolata', sans-serif;
+    --subtitle: 400 20px/120% var(--font-famlily-inconsolata);
+
+    --font-family-maven-pro: 'Maven Pro' sans-serif;
+    --text-md: 400 16px/140% var(--font-family-maven-pro);
+    --text-sm-: 400 14px/140% var(--font-family-maven-pro);
+}
+
+body {
+    background-color: var(--base-color-gray-400);
+    background-image: url(../assets/images/Background_Intro.png);
+
+ 
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+}
+
+h1, h2, h3 {
+    font: inherit;
+}
+
+
+.container {
+    max-width: 1366px;
+    padding-inline: 32px;
+    margin-inline: auto;
+}
+
+
+
+
